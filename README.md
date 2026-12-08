@@ -43,7 +43,9 @@ Mở file `js/site-data.js` và chỉnh tại mục `links`:
 ```javascript
 links: {
   discordInvite: "https://discord.gg/XK3RJMPD8j",
-  downloadDrive: "https://www.mediafire.com/file/65kn4uegwp00slp/MacgoPro.rar/file",
+  downloadDrive: "https://drive.google.com/file/d/1mADaGmpupKE2l3mcG8qKFZHtIxH1FpN0/view?usp=sharing",
+  downloadMediaFire: "https://www.mediafire.com/file/w1z3icw08xzt2dc/MacgoPro.rar/file",
+  downloadMega: "https://mega.nz/file/TYkyxLYC#Fgw-J4B_j5G_e9nVNjcM4ZdASbVbyWtT122eYwLErLE",
   youtubeWatch: "https://www.youtube.com/watch?v=U-3y32RV4Eo",
   youtubeId: "U-3y32RV4Eo"
 }

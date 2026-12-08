@@ -57,6 +57,13 @@
   max-width: 590px;
 }
 
+.download-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
 .hero-ctas {
   display: flex;
   flex-wrap: wrap;

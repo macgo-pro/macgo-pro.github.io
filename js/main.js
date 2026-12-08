@@ -41,7 +41,6 @@
     },
     links: {
       discordInvite: "https://discord.gg/XK3RJMPD8j",
-      downloadDrive: "https://www.mediafire.com/file/65kn4uegwp00slp/MacgoPro.rar/file",
       youtubeWatch: "https://www.youtube.com/watch?v=U-3y32RV4Eo",
       youtubeId: "U-3y32RV4Eo"
     },
@@ -164,11 +163,10 @@
   }
 
   /* --------------------------------------------------------------------------
-     2. Official Links Synchronization ([data-link="discord" | "drive" | "youtube"])
+     2. Official Links Synchronization
      -------------------------------------------------------------------------- */
   function syncOfficialLinks() {
     const discordUrl = SITE.links.discordInvite || DEFAULT_DATA.links.discordInvite;
-    const driveUrl = SITE.links.downloadDrive || DEFAULT_DATA.links.downloadDrive;
     const ytUrl = SITE.links.youtubeWatch || DEFAULT_DATA.links.youtubeWatch;
 
     document.querySelectorAll('[data-link="discord"]').forEach(function (el) {
@@ -177,10 +175,9 @@
       el.setAttribute("rel", "noopener noreferrer");
     });
 
-    document.querySelectorAll('[data-link="drive"]').forEach(function (el) {
-      el.setAttribute("href", driveUrl);
-      el.setAttribute("target", "_blank");
-      el.setAttribute("rel", "noopener noreferrer");
+    document.querySelectorAll("a[data-download]").forEach(function (el) {
+      const url = SITE.links[el.dataset.download];
+      if (url) el.setAttribute("href", url);
     });
 
     document.querySelectorAll('[data-link="youtube"]').forEach(function (el) {
